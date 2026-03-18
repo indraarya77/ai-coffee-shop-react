@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #b84b14;
+  --color-secondary: #2d1a12;
+  --color-accent: #fdf8f5;
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-custom: 12px;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background-color: #fdfcfb;
+  color: #2d1a12;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

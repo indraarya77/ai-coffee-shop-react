@@ -1,0 +1,5 @@
+{
+  "name": "Brew Coffee Shop",
+  "description": "A modern coffee shop web application with menu, product details, and checkout flow.",
+  "requestFramePermissions": []
+}
