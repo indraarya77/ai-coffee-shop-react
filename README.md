@@ -1,7 +1,7 @@
-# AI-Powered Coffee Shop Web App ☕🤖
+# Brew CoffeeShop POSp Web App ☕🤖
 
 ## 📌 Deskripsi Proyek
-Proyek ini adalah prototipe aplikasi web *e-commerce* untuk kedai kopi modern ("Brew Coffee Shop") yang mengintegrasikan teknologi **Generative AI**. Dibangun menggunakan ekosistem *Front-End* modern, aplikasi ini menawarkan pengalaman antarmuka yang elegan, responsif, dan interaktif (Single Page Application).
+Proyek ini adalah prototipe aplikasi web *POS* untuk kedai kopi modern ("Brew Coffee Shop") yang mengintegrasikan teknologi **Generative AI**. Dibangun menggunakan ekosistem *Front-End* modern, aplikasi ini menawarkan pengalaman antarmuka yang elegan, responsif, dan interaktif (Single Page Application).
 
 Integrasi dengan **Google Gemini API** (`@google/genai`) memungkinkan aplikasi ini untuk memiliki fitur-fitur cerdas generasi berikutnya (seperti asisten virtual, rekomendasi menu dinamis, atau pembuatan konten otomatis).
 
@@ -22,8 +22,8 @@ Integrasi dengan **Google Gemini API** (`@google/genai`) memungkinkan aplikasi i
 **Langkah-langkah:**
 1. Clone repository ini:
    \`\`\`bash
-   git clone https://github.com/indraarya77/ai-coffee-shop-react.git
-   cd ai-coffee-shop-react
+   git clone https://github.com/indraarya77/Brew-CoffeeShop-POS.git
+   cd Brew-CoffeeShop-POS
    \`\`\`
 
 2. Instal semua *dependencies*:
